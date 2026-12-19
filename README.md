@@ -15,7 +15,7 @@ A 12 V → 5 V automotive supply stage simulated in **LTspice 24** with the Anal
 - [Key takeaways](#key-takeaways)
 - [Limitations](#limitations)
 - [Future work](#future-work)
-- [Interview Q&A](#interview-qa)
+- [Design FAQ](#design-faq)
 
 ---
 
