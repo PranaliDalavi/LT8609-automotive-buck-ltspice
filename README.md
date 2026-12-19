@@ -194,7 +194,7 @@ These results come from a simulation and should be read with these limits in min
 
 ---
 
-## Interview Q&A
+## Design FAQ
 
 **Why is the P-MOSFET drain connected to the battery, not the source?**
 So that the body diode points from the battery to the load. At power-up the body diode conducts first, which lets the source rise and gives the FET the V<sub>GS</sub> it needs to turn on. If the FET were flipped, the body diode would conduct in reverse and there would be no protection.
@@ -216,4 +216,3 @@ Add an input TVS and EMI filter, use an ideal-diode controller with an N-MOSFET,
 
 ---
 
-*Simulated with LTspice 24.1. Device models from the Analog Devices LTspice library.*
